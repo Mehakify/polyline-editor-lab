@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Polyline Editor</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial;
+}
+
+/* 🔹 LEFT MENU */
+#menu {
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 220px;
+  height: 100%;
+  background: #222;
+  color: white;
+  padding: 15px;
+  box-sizing: border-box;
+}
+
+/* 🔹 CANVAS */
+#canvas {
+  margin-left: 220px;
+  background: white;
+  display: block;
+}
+
+/* TEXT STYLE */
+#menu h3 {
+  margin-top: 0;
+}
+
+#menu p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+</style>
+</head>
+
+<body>
+
+<div id="menu">
+  <h3>Polyline Editor</h3>
+
+  <p id="mode">Mode: IDLE</p>
+
+  <hr>
+
+  <p><b>Controls:</b></p>
+  <p>
+    b → Begin<br>
+    d → Delete<br>
+    m → Move<br>
+    r → Refresh<br>
+    q → Quit<br>
+    g → Grid ON/OFF<br>
+    s → Save Image
+  </p>
+</div>
+
+<canvas id="canvas" width="900" height="500"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
